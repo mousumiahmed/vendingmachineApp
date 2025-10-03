@@ -1,38 +1,72 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+body{
+  background-color: red;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.container {
+  display: flex;
+    flex-direction: row;
+    padding: 20px;
+    width: 100%;
+    height: 400px;
+    background-color: yellow;
+}
+h1{
+ 
+  justify-content: center;
+  text-align: center;
+  font-family: cursive;
+  color: rgb(247, 186, 6);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.gap-4{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-left: 30px;
+  flex-wrap: wrap;
+}
+/* src/styles.css */
+
+/* Custom vending machine styling */
+.machine-bg {
+  background: linear-gradient(135deg, #fdfdfd, #f0f4f8);
+}
+
+.product-card {
+  transition: transform 0.2s ease-in-out;
+ 
+}
+.product-card:hover {
+  transform: scale(1.05);
+}
+.credit{
+  font-family: fantasy;
+  margin: 20px;
+  display: table;
+  font-style: normal;
+  color: red;
+  margin-left: 200px;
+  
+}
+
+.Adminside{
+      display: table-cell;
+}
+.product-card{
+   width: 150px;
+    background-color: rgb(202, 13, 13);
+    color: white;
+    font-style: initial;
+    font-size:large;
+    font-family: ui-monospace;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    button{
+      background-color:yellow;
+      color: rgb(9, 9, 9);
+      font-family: cursive;
+      float: right;
+    }
 }
